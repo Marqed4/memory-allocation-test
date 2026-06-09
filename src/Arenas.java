@@ -2,8 +2,8 @@ import java.lang.foreign.Arena;
 import java.lang.foreign.MemorySegment;
 import java.lang.foreign.ValueLayout;
 
-//Trying to allocate 1 GB of RAM for 5 minutes
-///  1GB / 32GB DDR5 = ((1 / 32) 100) 3% - 4% increase in the windows resource monitor
+// Trying to allocate 1 GB of RAM for 5 minutes
+// 1GB / 32GB DDR5 = ((1 / 32) 100) 3% - 4% increase in the windows resource monitor
 public static void main(String[] args) throws InterruptedException {
 
     try (Arena arena = Arena.ofConfined()) {

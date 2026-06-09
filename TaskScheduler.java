@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 class TaskScheduler {
-    //MIMIC CPU COOLDOWN
+    // MIMIC CPU COOLDOWN
     // PriorityQueue<Character> schedule = new PriorityQueue<>();
     ArrayDeque<Character> schedule = new ArrayDeque<>();
     ArrayList<Character> scheduleOrder = new ArrayList<>();
@@ -64,10 +64,6 @@ class TaskScheduler {
     */
     public boolean checkIntervalLimitation(Character x, int limit)
     {
-        /*
-        */
-
-
         if (scheduleOrder.size() < 1) return true;
 
         int reach = scheduleOrder.size() - limit;
@@ -118,8 +114,6 @@ class TaskScheduler {
         }
     }
 
-    /*
-    */
     public int runleastInterval(char[] tasks, int n)
     {
         loadTasksInSchedule(tasks);
@@ -140,6 +134,8 @@ class TaskScheduler {
         return runleastInterval(tasks, n);
     }
 }
+
+// Unit Tests
 
 class runTaskScheduler
 {
